@@ -31,7 +31,7 @@ Then follow steps 1, 2 and 4 below (you can skip building it in Xcode).
 
 ## Setup
 
-Needs macOS 27 or later, [uv](https://docs.astral.sh/uv/) (`brew install uv`),
+Needs macOS 26 or later, [uv](https://docs.astral.sh/uv/) (`brew install uv`),
 [Bambu Studio](https://bambulab.com/en/download/studio) in /Applications, and
 optionally Blender for nicer pictures. Xcode only if you build the app yourself.
 

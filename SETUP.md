@@ -7,7 +7,7 @@ installing anything. Skip a step that's already done.
 
 ## 1. Check the Mac
 
-- `sw_vers -productVersion` must be 27 or later (the Spools app needs it).
+- `sw_vers -productVersion` must be 26 or later (the Spools app needs it).
 - Homebrew: `brew --version`. If it's missing, show them the one-line installer
   from https://brew.sh and let them run it (it asks for their password).
 
