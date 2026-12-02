@@ -14,6 +14,15 @@ P2S (with an AMS 2 Pro) from a Mac app.
 - **`Spools/slice.py`, `send.py`, `bambu.py`**: slicing with Bambu Studio's own
   profiles, and sending a job to the printer, from the command line.
 
+## Set it up by asking Claude
+
+In Claude Code, say:
+
+> Clone https://github.com/mathieutozer/print-workshop to ~/code/print-workshop and set it up by following its SETUP.md.
+
+Claude installs the tools, the skill and the app, and asks you for the printer's
+IP address, serial number and access code.
+
 ## Download the app
 
 Get `Spools.zip` from the [latest release](https://github.com/mathieutozer/print-workshop/releases/latest), unzip it and

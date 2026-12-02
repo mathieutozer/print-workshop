@@ -22,9 +22,15 @@ nonisolated enum ProjectMaker {
     /// Where new projects go unless asked otherwise.
     static var defaultParent: URL { FileManager.default.homeDirectoryForCurrentUser.appending(path: "code/3D") }
 
-    /// The Spools folder, where slice.py is: the one this app was built from.
+    /// The Spools folder, where slice.py is. install.sh links the kit's skill
+    /// from the print-workshop repo, so Spools/ is found beside it there; an
+    /// app built from source falls back to the folder it was built from.
     static var spools: String {
-        URL(filePath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().path
+        let repo = kit.resolvingSymlinksInPath()
+            .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+        let beside = repo.appending(path: "Spools")
+        if FileManager.default.fileExists(atPath: beside.appending(path: "slice.py").path) { return beside.path }
+        return URL(filePath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().path
     }
 
     struct Failure: LocalizedError {
