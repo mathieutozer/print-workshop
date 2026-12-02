@@ -1,0 +1,33 @@
+{
+  "originHash" : "52dd42e3b647e351ff7bf046a5cc489d60961341d40c174f5f46b15b5c996106",
+  "pins" : [
+    {
+      "identity" : "swift-design-system",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mathieutozer/swift-design-system.git",
+      "state" : {
+        "revision" : "edb48f5e9a715b7bdeff224599a36fd67dfbcc22",
+        "version" : "0.1.0"
+      }
+    },
+    {
+      "identity" : "swift-inspector-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/mathieutozer/swift-inspector-kit.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "c38337c99945908129998ac0cd194659c94261a6"
+      }
+    },
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-syntax",
+      "state" : {
+        "revision" : "4799286537280063c85a32f09884cfbca301b1a1",
+        "version" : "602.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}

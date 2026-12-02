@@ -1,0 +1,6 @@
+build123d==0.13.0
+ocp-vscode==4.2.0
+trimesh==5.2.0
+networkx==3.7
+scipy==1.18.1
+matplotlib==3.11.2
